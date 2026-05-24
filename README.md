@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi 👋 I'm Mary Sabu
 
-<!--
-**maryysabu/maryysabu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 Cyber Security Engineering Student  
+🤖 Exploring AI, Machine Learning & Cyber Security  
+💻 Passionate about Python and secure software development  
+🚀 Building projects and improving problem-solving skills  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- C
+- Python
+- MySQL
+- HTML/CSS
+- Git & GitHub
+
+---
+
+## 🚀 Projects
+
+### 🚗 Vehicle Rental System
+DBMS mini project using PHP & MySQL.
+
+### 👁 Eye Gaze Focus Tracker
+Focus detection project.
+
+### 🎮 LAN Multiplayer Tic Tac Toe
+Python socket programming multiplayer game.
+
+### 🛡 Phishing Detection using ML
+Machine learning model for phishing website detection.
+
+---
+
+## 📚 Currently Learning
+- Cyber Security
+- Artificial Intelligence & ML
+- Linux
+- Network Security
+- Ethical Hacking
+
+---
+
+## 📫 Connect With Me
+- GitHub: https://github.com/maryysabu
+- LinkedIn: https://www.linkedin.com/in/mary-sabu-020152352/
